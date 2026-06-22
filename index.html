@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Temple Road Garage | Luxury Performance</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <!-- Background Animated Orbs -->
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+
+    <!-- Minimal Navbar -->
+    <nav class="navbar">
+      <div class="container nav-content">
+        <a href="#hero" class="logo">Temple Road Garage.</a>
+        <div class="nav-right">
+          <ul class="nav-links">
+            <li><a href="#services">Services</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+          <a href="#contact" class="btn btn-gold nav-cta">Book</a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Scroll Snapping Container -->
+    <main class="scroll-container">
+      
+      <!-- Slide 1: Hero -->
+      <section id="hero" class="slide hero-slide">
+        <div class="hero-bg-image">
+          <img src="/hero_bg.png" alt="High performance garage" />
+          <div class="hero-vignette"></div>
+        </div>
+        <div class="container hero-container">
+          <div class="hero-text">
+            <h1 class="massive-text reveal">NO<br/>COMPROMISES.</h1>
+            <p class="subtitle reveal reveal-delay-1">Your trusted partner on the road in Oxford. At Temple Road Garage, we're dedicated to keeping Oxford moving safely and smoothly.</p>
+          </div>
+          
+          <div class="hero-glass-card reveal reveal-delay-2">
+            <h2>Ready for perfection?</h2>
+            <p>Experience transparent, reliable, and expert servicing for your vehicle.</p>
+            <div class="card-actions">
+              <a href="#contact" class="btn btn-gold">Book Appointment</a>
+              <a href="tel:+441865777775" class="btn btn-glass"><i class="ph ph-phone"></i> +44 1865 777775</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 2: Services -->
+      <section id="services" class="slide services-slide">
+        <div class="container">
+          <div class="section-header reveal">
+            <h2 class="massive-text gold-text">SERVICES</h2>
+            <p class="subtitle">A comprehensive suite of solutions tailored to keep you safely on the road.</p>
+          </div>
+          
+          <div class="services-grid stagger-container">
+            <!-- Card 1 -->
+            <div class="glass-card service-card reveal-stagger">
+              <i class="ph-fill ph-wrench icon-gold"></i>
+              <h3>MOT Testing</h3>
+              <p>Ensure total compliance with safety and environmental standards.</p>
+              <a href="#contact" class="link-gold">Book MOT <i class="ph ph-arrow-right"></i></a>
+            </div>
+            
+            <!-- Card 2 -->
+            <div class="glass-card service-card reveal-stagger">
+              <i class="ph-fill ph-tow-truck icon-gold"></i>
+              <h3>Recovery</h3>
+              <p>Rapid response breakdown recovery to get you to safety without delay.</p>
+              <a href="tel:+441865777775" class="link-gold">Call Now <i class="ph ph-phone"></i></a>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="glass-card service-card reveal-stagger">
+              <i class="ph-fill ph-car-profile icon-gold"></i>
+              <h3>Repairs</h3>
+              <p>Advanced diagnostics and precision repairs using high-quality parts.</p>
+              <a href="#contact" class="link-gold">Enquire <i class="ph ph-arrow-right"></i></a>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="glass-card service-card reveal-stagger">
+              <i class="ph-fill ph-engine icon-gold"></i>
+              <h3>Servicing</h3>
+              <p>Preventative maintenance schedules designed to optimize performance.</p>
+              <a href="#contact" class="link-gold">Book Service <i class="ph ph-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 3: About -->
+      <section id="about" class="slide about-slide">
+        <div class="container about-container">
+          <div class="about-image-wrapper reveal">
+            <img src="/about_us_garage.png" alt="Mechanic working" />
+            <div class="glass-overlay"></div>
+          </div>
+          <div class="about-content">
+            <h2 class="massive-text outline-text reveal reveal-delay-1">HONESTY</h2>
+            <h2 class="massive-text reveal reveal-delay-2">& CARE</h2>
+            <div class="glass-card about-card reveal reveal-delay-3">
+              <p>Core values like integrity, transparency, and exceptional customer service guide everything we do. When you choose Temple Road Garage, you can always expect honest assessments, clear explanations, and expert workmanship.</p>
+              <ul class="gold-list">
+                <li><i class="ph-fill ph-check-circle"></i> Honest, upfront pricing</li>
+                <li><i class="ph-fill ph-check-circle"></i> State-of-the-art diagnostics</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 4: Contact & Footer -->
+      <section id="contact" class="slide contact-slide">
+        <div class="container contact-container">
+          <div class="contact-dashboard glass-card reveal">
+            <div class="contact-left">
+              <h2 class="massive-text gold-text">GET IN<br/>TOUCH</h2>
+              <p class="subtitle">Ready to experience the best automotive care in Oxford?</p>
+            </div>
+            <div class="contact-right">
+              <a href="tel:+441865777775" class="contact-block">
+                <div class="icon-box"><i class="ph-fill ph-phone"></i></div>
+                <div class="contact-details">
+                  <span class="label">Call Us</span>
+                  <span class="value">+44 1865 777775</span>
+                </div>
+              </a>
+              <a href="https://api.whatsapp.com/send?phone=+447926567764" class="contact-block" target="_blank">
+                <div class="icon-box"><i class="ph-fill ph-whatsapp-logo"></i></div>
+                <div class="contact-details">
+                  <span class="label">Message</span>
+                  <span class="value">WhatsApp Us</span>
+                </div>
+              </a>
+              <a href="mailto:TempleRoadGarage@PROTONMAIL.COM" class="contact-block">
+                <div class="icon-box"><i class="ph-fill ph-envelope-simple"></i></div>
+                <div class="contact-details">
+                  <span class="label">Email</span>
+                  <span class="value">TempleRoadGarage@PROTONMAIL.COM</span>
+                </div>
+              </a>
+            </div>
+          </div>
+          
+          <footer class="minimal-footer reveal reveal-delay-1">
+            <div class="hours">
+              <strong>Hours:</strong> Mon-Fri 9:00AM - 5:00PM | Sat 10:00AM - 4:00PM | Sun Closed
+            </div>
+            <div class="copyright">
+              &copy; 2026 Temple Road Garage. All rights reserved.
+            </div>
+          </footer>
+        </div>
+      </section>
+
+    </main>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
